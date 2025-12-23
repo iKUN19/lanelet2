@@ -1,0 +1,11 @@
+# Core dependencies for map conversion
+pyproj>=3.0.0
+pyyaml>=5.1
+
+# GUI dependencies (optional)
+PyQt5>=5.15.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0

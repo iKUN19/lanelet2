@@ -1,0 +1,35 @@
+# Example map_projector_info.yaml
+# This file should be placed in the same directory as lanelet2_map.osm
+
+# Map origin coordinates (WGS84)
+map_origin:
+  # Latitude in degrees (example: Guiyang, China)
+  latitude: 26.748
+
+  # Longitude in degrees (example: Guiyang, China)
+  longitude: 106.668
+
+  # Altitude in meters above sea level
+  altitude: 1100.0
+
+# Example coordinates for different cities:
+#
+# Beijing:
+#   latitude: 39.9
+#   longitude: 116.4
+#   altitude: 50.0
+#
+# Shanghai:
+#   latitude: 31.2
+#   longitude: 121.5
+#   altitude: 4.0
+#
+# Shenzhen:
+#   latitude: 22.5
+#   longitude: 114.0
+#   altitude: 10.0
+#
+# Chengdu:
+#   latitude: 30.7
+#   longitude: 104.1
+#   altitude: 500.0
